@@ -38,10 +38,10 @@ Compatible for both Windows and Linux.
    - Allowed brake input _(0%, 25%, 50%, 75%, 100%)_ before cruise gets canceled automatically.
 
 **5. Parking Sensors**
-   - 6 sensors _(front, back, and corners of all vehicles)_ measures distances between vehicles and layout objects.
+   - 6 sensors _(front, back, and corners of any vehicles)_ measures distances between vehicles and layout objects.
    - Audio beeps to indicate the distance with customizable tone pitch and volume.
    - Calibration screen to calibrate every vehicle mods **(REQUIRED)**.
-   - Duration at stop timer config _(3s, 5s, 10s, 15s, NONE)_.
+   - Duration at stop timer option _(3s, 5s, 10s, 15s, NONE)_.
 
 **6. Safety and Driver Assists**
    - **Auto Hold:** Holds 50% brakes after a stop and hold the brake pedal for 3 seconds. Automatically releases when pressing accelerator.
@@ -57,8 +57,8 @@ Compatible for both Windows and Linux.
    - **Keyboard/Mouse -> Analog:** Converts keyboard/mouse inputs to smooth analog steering and pedals with sensitivity and response speed controls.
 
 
-## CONTROLS and KEYBINDS
-**1. Cruise Control (Arrow Keys and Page Up/Down)**
+## CONTROLS AND KEYBINDS
+**1. Cruise Control**
    - **Up Arrow:** Tap for +5 speed/Resume previous speed, hold for +1 speed
    - **Down Arrow:** Tap for -5 speed/Set current speed, hold for -1 speed
    - **Left Arrow:** Cancel/pause cruise
@@ -67,13 +67,13 @@ Compatible for both Windows and Linux.
    - **Page Down:** Decrease following distance gap _(far > normal > near)_
    _(Supports InSim chat commands that can be used to bind in other keys: /i acc, /i acc set, /i acc res, /i acc off, /i acc+, /i acc-, /i acc gap, /i acc mode)_
 
-**2. Smart Shift (Should be the same keybinds as your keybinds in-game)**
+**2. Smart Shift**
    - **Shift Lock:** Hold your real brake pedal when shifting P, R, N, D.
    - **Enter Sequential (D to S):** Double-tap Shift Up or hold Shift keys while in Drive (D).
    - **Exit Sequential (S to D):** Double-tap Shift Down while in S1, or Hold Shift keys in any gear.
 
 **3. Multi-Information Display (MID)**
-   - Click `[<]` and `[>]` on the screen to cycle pages (Trip, Fuel/Battery, Sensor, Cruise, Messages).
+   - Click `[<]` and `[>]` on the screen to cycle pages _(Trip, Fuel/Battery, Sensor, Cruise, Messages)_.
    - Click twice at the line on trip page or fuel/battery page that you want to reset while stopped.
 
 **4. In-Game Configuration Menu**
@@ -82,7 +82,7 @@ Compatible for both Windows and Linux.
    - Click the `[ IDA CONFIGURATION v1.0 ]` 5 times if you want to open the setup screen.
 
 
-## INSTALLATION and SETUP
+## INSTALLATION AND SETUP
 **A. Requirements**
 - Windows:
   1. Install vJoy: https://github.com/BrunnerInnovation/vJoy.
@@ -106,7 +106,7 @@ Compatible for both Windows and Linux.
 - Linux: Run `./ida` in terminal _(directory should be set inside IDA folder)_
 
 **D. Configure Virtual Controller in LFS (IMPORTANT)**
-- To allow IDA safety features/driver assistance (Cruise Control, AEB, Auto Hold, and Smart Auto) control the pedals:
+- To allow IDA safety features/driver assistance _(Cruise Control, AEB, Auto Hold, and Smart Auto)_ control the pedals:
   1. In LFS, go to `Options -> Controls -> Axes / FF`.
   2. Under Controller, select:
      - Windows: `vJoy Device`
