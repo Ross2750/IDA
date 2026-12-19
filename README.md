@@ -1,4 +1,4 @@
-# IDA - Intelligent Drive Assist v1.0
+# IDA - Intelligent Drive Assist v1.1
 IDA is an InSim and OutGauge application that adds driver assistance, safety features, realistic automatic transmission and better H-shifter and sequential transmission to Live for Speed.  
 
 Compatible for both Windows and Linux.
@@ -58,13 +58,12 @@ Compatible for both Windows and Linux.
 
 
 ## CONTROLS AND KEYBINDS
-**1. Cruise Control**
+**1. Cruise Control (Customizable in the configuration)**
    - **Up Arrow:** Tap for +5 speed/Resume previous speed, hold for +1 speed
    - **Down Arrow:** Tap for -5 speed/Set current speed, hold for -1 speed
    - **Left Arrow:** Cancel/pause cruise
    - **Right Arrow:** Tap to turn cruise on/off, hold to switch between standard and adaptive cruise
-   - **Page Up:** Increase following distance gap _(near > normal > far)_
-   - **Page Down:** Decrease following distance gap _(far > normal > near)_
+   - **End:** Adjusts the following distance
    _(Supports InSim chat commands that can be used to bind in other keys: /i acc, /i acc set, /i acc res, /i acc off, /i acc+, /i acc-, /i acc gap, /i acc mode)_
 
 **2. Smart Shift**
@@ -73,13 +72,13 @@ Compatible for both Windows and Linux.
    - **Exit Sequential (S to D):** Double-tap Shift Down while in S1, or Hold Shift keys in any gear.
 
 **3. Multi-Information Display (MID)**
-   - Click `[<]` and `[>]` on the screen to cycle pages _(Trip, Fuel/Battery, Sensor, Cruise, Messages)_.
+   - Click `[<]` and `[>]` on the screen to change page.
    - Click twice at the line on trip page or fuel/battery page that you want to reset while stopped.
 
 **4. In-Game Configuration Menu**
    - Stop the vehicle.
    - Click the `[ IDA CFG ]` button at the bottom of the screen.
-   - Click the `[ IDA CONFIGURATION v1.0 ]` 5 times if you want to open the setup screen.
+   - Click the `[ IDA CONFIGURATION v1.0 ]` 5 times if you want to re-open the setup screen.
 
 
 ## INSTALLATION AND SETUP
