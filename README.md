@@ -1,4 +1,4 @@
-# IDA - Intelligent Drive Assist v1.1
+# IDA - Intelligent Drive Assist v1.2
 IDA is an InSim and OutGauge application that adds driver assistance, safety features, realistic automatic transmission and better H-shifter and sequential transmission to Live for Speed.  
 
 Compatible for both Windows and Linux.
