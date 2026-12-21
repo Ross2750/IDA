@@ -56,6 +56,13 @@ Compatible for both Windows and Linux.
    - **Controller Mode:** Allows you to use your controller/wheel/pedals.
    - **Keyboard/Mouse -> Analog:** Converts keyboard/mouse inputs to smooth analog steering and pedals with sensitivity and response speed controls.
 
+**8. Drive Modes**
+- Changes the responsiveness of the throttle, gearbox, and steering.
+   1. **Eco:** less responsive throttle, shifts at lower RPM, slower steering
+   2. **Normal:** balanced throttle responsiveness, shifts at balanced RPM, balanced steering
+   3. **Sport:** very responsive throttle, shifts at higher RPM, faster steering
+   4. **Custom:** individual customization of the responsiveness for throttle, gearbox, steering _(Eco, Normal, Sport)_
+
 
 ## CONTROLS AND KEYBINDS
 **1. Cruise Control (Customizable in the configuration)**
@@ -75,7 +82,10 @@ Compatible for both Windows and Linux.
    - Click `[<]` and `[>]` on the screen to change page.
    - Click twice at the line on trip page or fuel/battery page that you want to reset while stopped.
 
-**4. In-Game Configuration Menu**
+**4. Others (Customizable)**
+   - **Drive Mode Switcher:** Page Down
+
+**5. In-Game Configuration Menu**
    - Stop the vehicle.
    - Click the `[ IDA CFG ]` button at the bottom of the screen.
    - Click the `[ IDA CONFIGURATION v1.0 ]` 5 times if you want to re-open the setup screen.
@@ -98,7 +108,7 @@ Compatible for both Windows and Linux.
    OutGauge IP 127.0.0.1
    OutGauge Port 30000
    OutGauge ID 0
-4. Start LFS, enter any track, and type: `/insim 29999`
+3. Start LFS, enter any track, and type: `/insim 29999`
 
 **C. Launching IDA**
 - Windows: Run `ida.exe`
@@ -110,8 +120,8 @@ Compatible for both Windows and Linux.
   2. Under Controller, select:
      - Windows: `vJoy Device`
      - Linux: `IDA Virtual Controller`
-  4. Assign Steer, Throttle, and Brake to the virtual axes.
-  5. If using Smart Shift, unbind shift up and shift down keys.
+  3. Assign Steer, Throttle, and Brake to the virtual axes.
+  4. If using Smart Shift, unbind shift up and shift down keys.
 
 **E. Setup and Mod Calibration**
 1. Follow the setup on the first open of IDA to configure the units, volume, and input devices.
