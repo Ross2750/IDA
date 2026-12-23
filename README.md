@@ -94,20 +94,30 @@ Compatible for both Windows and Linux.
 ## INSTALLATION AND SETUP
 **A. Requirements**
 - Windows:
-  1. Install vJoy: https://github.com/BrunnerInnovation/vJoy.
+  1. Install vJoy _(for virtual controller)_: https://github.com/BrunnerInnovation/vJoy.
   2. Make sure vJoy Device is enabled.
 - Linux:
-  1. Make sure you have write permissions in `/dev/uinput`.
-  2. Install `pw-play/paplay/aplay` and `xdotool`.
+  1. Follow these instructions to have write permissions in ``/dev/uinput`` _(Used to detect keyboard and mouse inputs)_:
+  - Open terminal and paste this command: ``sudo usermod -aG input "$USER"``
+  - Paste these next commands:  
+      ```
+      echo 'KERNEL=="uinput", SUBSYSTEM=="misc", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"' | sudo tee /etc/udev/rules.d/99-uinput.rules  
+      sudo udevadm control --reload-rules
+      sudo udevadm trigger /dev/uinput[/i]
+      ```
+  2. Install `pw-play/paplay/aplay` _(for audio)_ and `xdotool` _(for virtual controller)_.
+  3. Restart your computer
 
 **B. Configure LFS OutGauge and InSim**
 1. Make sure Live for Speed is closed.
 2. Open cfg.txt in your LFS folder and set:
-   ```OutGauge Mode 2
+   ```
+   OutGauge Mode 2
    OutGauge Delay 1
    OutGauge IP 127.0.0.1
    OutGauge Port 30000
    OutGauge ID 0
+   ```
 3. Start LFS, enter any track, and type: `/insim 29999`
 
 **C. Launching IDA**
