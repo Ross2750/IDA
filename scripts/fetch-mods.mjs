@@ -108,11 +108,21 @@ async function worker() {
 
 await Promise.all(Array.from({ length: CONCURRENCY }, () => worker()));
 
-const payload = {
-  updatedAt: new Date().toISOString(),
-  count: Object.keys(nextMods).length,
-  mods: nextMods,
-};
+// Format one mod per line, sorted by ID
+const sortedIds = Object.keys(nextMods).sort();
+const lines = sortedIds.map((id, i) => {
+  const comma = i < sortedIds.length - 1 ? ',' : '';
+  return `    ${JSON.stringify(id)}: ${JSON.stringify(nextMods[id])}${comma}`;
+});
 
-await fs.writeFile('mods.json', JSON.stringify(payload), 'utf8');
-console.log(`Saved mods.json with ${payload.count} mods.`);
+const outJson =
+`{
+  "updatedAt": ${JSON.stringify(new Date().toISOString())},
+  "count": ${sortedIds.length},
+  "mods": {
+${lines.join('\n')}
+  }
+}\n`;
+
+await fs.writeFile('mods.json', outJson, 'utf8');
+console.log(`Saved mods.json with ${sortedIds.length} mods.`);
